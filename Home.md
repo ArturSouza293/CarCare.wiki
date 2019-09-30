@@ -6,6 +6,6 @@
 
 [2. VISÕES](https://github.com/ArturSouza293/CarCare/wiki/2.-VIS%C3%95ES-DO-SISTEMA)
 
-//link 3
+[3. CASOS DE USP](https://github.com/ArturSouza293/CarCare/wiki/3.-VISÃO---INFORMAÇÃO)
 
 [EM DESENVOLVIMENTO]
