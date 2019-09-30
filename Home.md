@@ -4,7 +4,7 @@
 
 [1. OBJETIVO ](https://github.com/ArturSouza293/CarCare/wiki/1.-OBJETIVO)
 
-//link 2
+[2. VISÕES](https://github.com/ArturSouza293/CarCare/wiki/2.-VIS%C3%95ES-DO-SISTEMA)
 
 //link 3
 
