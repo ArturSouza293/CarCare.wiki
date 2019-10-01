@@ -8,4 +8,6 @@
 
 [3. CASOS DE USO](https://github.com/ArturSouza293/CarCare/wiki/3.-VISÃO---INFORMAÇÃO)
 
+[4. TECNOLOGIA](https://github.com/ArturSouza293/CarCare/wiki/4.-VIS%C3%83O-TECNOLOGIA)
+
 [EM DESENVOLVIMENTO]
